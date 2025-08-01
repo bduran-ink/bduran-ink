@@ -1,16 +1,19 @@
-## Hi there 👋
+## Bianca Duran 
 
-<!--
-**bduran-ink/bduran-ink** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## skills 
 
-Here are some ideas to get you started:
+## about me 
+Welcome to my blog!
+ I'm am now currently a student at CodeCrew.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+What I enjoy doing...
+- Traveling 
+- Exploring nature
+- Fall weather
+- Reading books
+- Concerts and comedy shows
+- listening to music
+- Watching horror movies 
+- Anime
+- Musesum
